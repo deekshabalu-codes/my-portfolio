@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deeksha Balakrishnan — Software Developer, Technical Writer &amp; SEO Content Strategist</title>
+    <meta
+      name="description"
+      content="Portfolio of Deeksha Balakrishnan — Computer Science engineer (CGPA 9.17) based in Coimbatore, India. Building software and writing SaaS product documentation, technical content, and SEO blogs."
+    />
+    <meta
+      name="keywords"
+      content="Deeksha Balakrishnan, Software Developer, Technical Content Writer, SaaS Product Documentation, SEO Blog Writer, MERN Stack, Generative AI, Coimbatore"
+    />
+    <meta name="author" content="Deeksha Balakrishnan" />
+    <meta name="theme-color" content="#0A0A0A" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#FAFAF7" media="(prefers-color-scheme: light)" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Deeksha Balakrishnan — Software Developer &amp; Technical Writer" />
+    <meta
+      property="og:description"
+      content="Computer Science engineer (CGPA 9.17) who builds software and writes the documentation, SEO content, and technical stories that make products understood and found."
+    />
+    <meta property="og:url" content="https://deekshabalakrishnan.dev/" />
+    <meta property="og:site_name" content="Deeksha Balakrishnan" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Deeksha Balakrishnan — Software Developer &amp; Technical Writer" />
+    <meta
+      name="twitter:description"
+      content="Building software and writing SaaS product documentation, technical content, and SEO blogs that rank."
+    />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Google Fonts: Instrument Serif, Inter, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent flash of wrong theme before first paint -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = stored === 'light' || stored === 'dark' ? stored : prefersDark ? 'dark' : 'light';
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+          document.documentElement.style.colorScheme = theme;
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- JSON-LD Person Schema -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Deeksha Balakrishnan",
+        "jobTitle": "Software Developer & Technical Content Writer",
+        "description": "Computer Science engineer (CGPA 9.17) who builds software and writes SaaS product documentation, technical content, and SEO blogs.",
+        "email": "mailto:deekshabalu.workspace@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Coimbatore",
+          "addressRegion": "Tamil Nadu",
+          "addressCountry": "IN"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "SNS College of Engineering, Coimbatore"
+        },
+        "knowsLanguage": ["English", "Tamil", "French"],
+        "sameAs": [
+          "https://www.linkedin.com/in/deeksha-balu/",
+          "https://github.com/deekshabalu-codes",
+          "https://medium.com/@deeksha-balu/",
+          "https://substack.com/@deekshabalu",
+          "https://bsky.app/profile/deekshabalu.bsky.social"
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-bg text-text antialiased selection:bg-accent/25 selection:text-text">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

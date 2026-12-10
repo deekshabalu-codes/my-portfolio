@@ -1,0 +1,103 @@
+export const experiences = [
+  {
+    id: 'eclearnix',
+    role: 'Technical Content Writer',
+    company: 'ECLearnix EdTech Pvt. Ltd.',
+    monogram: 'EX',
+    location: 'Coimbatore / Hybrid',
+    period: 'Apr 2026 – Present',
+    current: true,
+    highlights: [
+      'Owns end-to-end book publication operations including editorial review, formatting, quality checks, and ISBN/DOI registration for titles distributed across Amazon, Flipkart, and Google Books.',
+      'Drives multi-platform content strategy across Instagram, LinkedIn, and YouTube, growing organic reach by up to 70%.',
+      'Authors technical blogs, ghostwritten articles, and website copy covering AI, cybersecurity, and EdTech.',
+      'Leads campaign content for iThink 2026 International Conference and ICASET, alongside campus ambassador programs.',
+      'Conducts SEO audits and builds content planners and editorial calendars adopted across the marketing team.',
+      'Engineered an n8n AI book-formatting workflow converting raw abstracts into publication-ready manuscripts.',
+      'Delivered 150+ AI training samples with 28% fewer QA revision cycles and 98%+ accuracy; recipient of the Skill-2-Win Award (November).',
+    ],
+    tags: ['Technical Writing', 'n8n Automation', 'SEO Audits', 'Publishing Ops', 'AI QA'],
+  },
+  {
+    id: 'allcollegeevent',
+    role: 'SEO Blog Writer',
+    company: 'AllCollegeEvent.com',
+    monogram: 'ACE',
+    location: 'Remote',
+    period: 'Aug 2026 – Present',
+    current: true,
+    highlights: [
+      'Produces long-form SEO blogs, 28 location-based landing pages (14 Indian cities, 14 international), and the pillar guide "What is a Conference".',
+      'Achieved Google Top 3 organic search rankings across multiple target editorial articles.',
+      'Executes keyword research, search-intent structuring, metadata optimization, FAQ schema blocks, internal linking, and a comprehensive SEO audit of allcollegeevent.com.',
+    ],
+    tags: ['Semantic SEO', 'SERP Strategy', 'Pillar Content', 'Technical SEO Audit'],
+  },
+  {
+    id: 'wise-work',
+    role: 'Content Writer & Production Intern',
+    company: 'Wise Work Technologies',
+    monogram: 'WW',
+    location: 'Remote',
+    period: 'May 2025 – Nov 2025',
+    current: false,
+    highlights: [
+      'Structured multi-domain content workflows that drove 32% higher training-data acceptance.',
+      'Grew organic reach by 70% across LinkedIn, Instagram, and Facebook through consistent editorial positioning.',
+    ],
+    tags: ['Content Production', 'LLM Data Quality', 'Organic Growth'],
+  },
+  {
+    id: 'leafline',
+    role: 'Freelance Content Writer',
+    company: 'Leafline Organics',
+    monogram: 'LO',
+    location: 'Remote',
+    period: 'Nov 2025 – Dec 2025',
+    current: false,
+    highlights: [
+      'Crafted brand-aligned product copy and educational wellness articles tailored for organic consumer discovery.',
+    ],
+    tags: ['Brand Copywriting', 'Product Storytelling'],
+  },
+  {
+    id: 'bizgurukul',
+    role: 'Freelance Content Writer',
+    company: 'Bizgurukul',
+    monogram: 'BG',
+    location: 'Remote',
+    period: 'Apr 2023 – Apr 2025',
+    current: false,
+    highlights: [
+      'Wrote conversion-focused course descriptions, landing page copy, and promotional campaigns over a two-year engagement.',
+    ],
+    tags: ['Conversion Copywriting', 'EdTech', 'Promotional Content'],
+  },
+];
+
+export const earlierInternships = [
+  {
+    id: 'nurture-infotech',
+    role: 'Data Analyst Intern',
+    company: 'Nurture Infotech Solutions',
+    summary: 'Python automation scripts and REST API integration workflows.',
+  },
+  {
+    id: 'cognifyz',
+    role: 'Data Science Intern',
+    company: 'CogniFyz Technologies',
+    summary: 'SQL query optimization yielding 30% faster data retrieval and clear product documentation.',
+  },
+  {
+    id: 'main-flow',
+    role: 'Full Stack Developer Intern',
+    company: 'Main Flow Services & Technologies',
+    summary: 'Built MERN stack modules and authored end-to-end deployment documentation.',
+  },
+  {
+    id: 'mach-it',
+    role: 'Data Science Intern',
+    company: 'Mach IT',
+    summary: 'Reduced data processing time by 40% and delivered executive Excel KPI dashboards.',
+  },
+];
